@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services</title>
+    <link rel="stylesheet" href="css/index.css">
+    <script defer src="js/index.js"></script>
+    <link rel="stylesheet" href="https://use.typekit.net/ihf5wun.css">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.7.0/fonts/remixicon.min.css" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <img class="header__img" src="media/Flor de Luna.svg" alt="">
+        <nav class="header__menu">
+            <ul>
+                <li class="header__link"> <a href="index.html">Inicio</a></li>
+                <li class="header__link"> <a href="Services.html">Servicios</a></li>
+                <li class="header__link"> <a class="current" href="Shop.html">Tienda</a></li>
+                <li class="header__link"> <a href="#">Contacto</a></li>
+            </ul>
+
+            <button onclick="openMenu()">
+                <i class="ri-menu-line"></i>
+            </button>
+        </nav>
+
+        <button class="shop">
+            <i class="ri-shopping-cart-2-fill"></i>
+        </button>
+    </header>
+
+    <section>
+        <div class="banner-text__content">
+            <div class="banner-text__titles">
+                <h2>Tienda</h2>
+                <p>Descubre nuestra colección de ramos diseñados con una estética limpia, natural y contemporánea. Cada arreglo está hecho a mano, pensado para transmitir belleza, calma y un toque especial en cualquier ocasión. Piezas únicas creadas con intención, listas para llevar a casa o regalar.</p>
+            </div>
+            <div class="banner-text__imgshop">
+            </div>
+        </div>
+
+    </section>
+
+    <!-- PRODUCTS -->  
+
+    <section>
+    <div class="product__block">
+
+        <div id="productGrid" class="product__cards"></div>
+    </div>
+    </section>
+
+    <!-- FOOTER -->
+<footer class="footer">
+    <div class="footer__block">
+        <div class="footer__heading">
+            <img class="footer__logo" src="media/Flor de Luna_b.svg" alt="">
+            <ul class="footer__icons">
+                <li><a href="#"><img src="media/InstagramLogo.svg" alt=""></a></li>
+            </ul>
+        </div>
+        <ul class="footer__links">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="Services.html">Servicios</a></li>
+            <li><a href="Shop.html">Tienda</a></li>
+        </ul>
+    </div>
+</footer>
+
+    <!-- MENU POPUP-->
+
+    <div id="headerMobil" class="header-mobil" class="active">
+        <div class="header-mobil__container">
+            <button class="close-pop" onclick="openMenu()">x</button>
+            <ul>
+                <li class="header__link-dos"> <a href="index.html">Inicio</a></li>
+                <li class="header__link-dos"> <a href="Services.html">Servicios</a></li>
+                <li class="header__link-dos"> <a class="current" href="#">Tienda</a></li>
+                <li class="header__link-dos"> <a href="#">Contacto</a></li>
+            </ul>
+        </div>
+
+    </div>
+
+</body>
+
+</html>

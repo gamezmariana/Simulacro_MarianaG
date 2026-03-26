@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flor de Luna</title>
+    <link rel="stylesheet" href="css/index.css">
+    <script defer src="js/index.js"></script>
+    <link rel="stylesheet" href="https://use.typekit.net/ihf5wun.css">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.7.0/fonts/remixicon.min.css" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <img class="header__img" src="media/Flor de Luna.svg" alt="">
+        <nav class="header__menu">
+            <ul>
+                <li class="header__link"> <a class="current" href="#">Inicio</a></li>
+                <li class="header__link"> <a href="Services.html">Servicios</a></li>
+                <li class="header__link"> <a href="Shop.html">Tienda</a></li>
+                <li class="header__link"> <a href="#">Contacto</a></li>
+            </ul>
+
+            <button onclick="openMenu()">
+                <i class="ri-menu-line"></i>
+            </button>
+        </nav>
+
+        <button class="shop">
+            <i class="ri-shopping-cart-2-fill"></i>
+        </button>
+    </header>
+
+    <!-- HERO BANNER -->
+    <section class="section hero-banner">
+        <div class="container hero-banner__izq">
+
+            <div class="hero-banner__title">
+                <h1>Flores con estilo.
+                    <br>Espacios con alma.
+                </h1>
+            </div>
+        </div>
+        <div class="container hero-banner__der">
+
+            <div class="hero-banner__text">
+                <h3>Diseño floral Contemporáneo </h3>
+                <h4>hecho a mano</h4>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- BANNER TEXT-->
+    <section>
+        <div class="banner-text">
+            <h4>Sobre Flor de Luna</h4>
+            <p class="h3">Creamos diseño floral artesanal con una estética limpia y contemporánea. Composiciones
+                delicadas que transforman espacios con elegancia y intención.</p>
+        </div>
+    </section>
+
+    <section>
+        <div class="banner-phrase">
+            <h3>Nuestros Servicios</h3>
+        </div>
+    </section>
+
+    <!-- SERVICES-->
+    <section>
+        <div class="services-block">
+            <div class="services-block__content">
+                <img src="media/servi_bodas.jpg" alt="">
+                <span class="h3">Bodas</span>
+            </div>
+            <div class="services-block__content">
+                <img src="media/servi_eventos.jpg" alt="">
+                <span class="h3">Eventos</span>
+            </div>
+            <div class="services-block__content">
+                <img src="media/servi_espacios.jpg" alt="">
+                <span class="h3">Espacios</span>
+            </div>
+        </div>
+        <div class="btn-width">
+            <a class="btn" href="Services.html">más información</a>
+        </div>
+    </section>
+
+    <section>
+        <div class="banner-phrase__long">
+            <h3 class="h4">Flores que hacen clic desde el primer segundo.</h3>
+        </div>
+    </section>
+
+    <!-- SLIDER-->
+    <section class="shop-slider">
+        <div class="shop-slider__intro">
+            <h2>Nuestra Tienda</h2>
+            <p>Arreglos y ramos diseñados con estética limpia y artesanal. Piezas únicas listas para llevar belleza y
+                calma a cualquier momento.</p>
+            <a href="Shop.html" class="btn">Ver Tienda</a>
+        </div>
+
+        <div class="shop-slider__wrapper">
+            <div class="shop-slider__track-container">
+                <div class="shop-slider__track" id="shopSliderTrack"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BANNER PHOTO-->
+    <section>
+        <div class="banner-photo">
+            <h2>Cuéntanos tu idea y te preparamos un presupuesto.</h2>
+            <a href="#" class="btn">CONTáCTaNOS</a>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+<footer class="footer">
+    <div class="footer__block">
+        <div class="footer__heading">
+            <img class="footer__logo" src="media/Flor de Luna_b.svg" alt="">
+            <ul class="footer__icons">
+                <li><a href="#"><img src="media/InstagramLogo.svg" alt=""></a></li>
+            </ul>
+        </div>
+        <ul class="footer__links">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="Services.html">Servicios</a></li>
+            <li><a href="Shop.html">Tienda</a></li>
+        </ul>
+    </div>
+</footer>
+
+    <!-- MENU POPUP-->
+
+    <div id="headerMobil" class="header-mobil" class="active">
+        <div class="header-mobil__container">
+            <button class="close-pop" onclick="openMenu()">x</button>
+            <ul>
+                <li class="header__link-dos"> <a class="current" href="index.html">Inicio</a></li>
+                <li class="header__link-dos"> <a href="Services.html">Servicios</a></li>
+                <li class="header__link-dos"> <a href="Shop.html">Tienda</a></li>
+                <li class="header__link-dos"> <a href="#">Contacto</a></li>
+            </ul>
+        </div>
+
+    </div>
+
+</body>
+
+</html>
